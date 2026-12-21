@@ -16,8 +16,8 @@ Run `python3 -m http.server 8000` from this folder, then open http://localhost:8
 - Deploy the contents of this directory to the chosen hosting provider. Canonical and indexing files assume https://michaelrohan.com/. Check domain configuration and HTTPS before making it public.
 
 ## Images
-- `assets/michael-rohan-hero-transparent.webp` — landscape transparent silver-bar hero.
-- `assets/michael-rohan-hero-landscape.webp` — opaque landscape portrait used for social and structured-data previews.
+- `assets/michael-rohan-hero-heather-gray.webp` — landscape transparent silver-bar hero in a heather gray jacket.
+- `assets/michael-rohan-hero-heather-gray-social.webp` — matching opaque portrait used for social and structured-data previews.
 - `assets/michael-rohan-full-body.webp` — experience-section cutout.
 - `assets/michael-rohan-community-landscape.webp` — community section photograph.
 - `assets/michael-rohan-with-column.webp` — alternate full-body cutout, retained for future layouts.
