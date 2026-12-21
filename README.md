@@ -18,7 +18,7 @@ Run `python3 -m http.server 8000` from this folder, then open http://localhost:8
 ## Images
 - `assets/michael-rohan-hero-heather-gray.webp` — landscape transparent silver-bar hero in a heather gray jacket.
 - `assets/michael-rohan-hero-heather-gray-social.webp` — matching opaque portrait used for social and structured-data previews.
-- `assets/michael-rohan-full-body.webp` — experience-section cutout.
+- `assets/michael-rohan-leaning-retouched.webp` — lighting-matched transparent experience-section cutout.
 - `assets/michael-rohan-community-landscape.webp` — community section photograph.
 - `assets/michael-rohan-with-column.webp` — alternate full-body cutout, retained for future layouts.
 
