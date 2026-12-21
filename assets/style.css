@@ -4,7 +4,9 @@
   --white: #f6f3eb;
   --ink: #f1efe8;
   --muted: #c2c3ba;
-  --accent: #d4b17a;
+  --accent: #ea85c0;
+  --accent-deep: #572044;
+  --accent-hover: #f3b5db;
   --rule: #424740;
   --dark: #242a26;
   --green: #1e2320;
@@ -45,9 +47,9 @@ h1 span { color: var(--accent); }
 .button span { font-size: 1.2rem; }
 .hero-figure img { aspect-ratio: 3/2; object-fit: contain; object-position: center; transform: scale(1.5); transform-origin: 60% 100%; }
 .section { padding-block: clamp(3.4rem, 6.5vw, 6.5rem); }
-.about-section { background: #5a421f; border-top: 1px solid rgba(246,243,235,.13); }
+.about-section { background: var(--accent-deep); border-top: 1px solid rgba(246,243,235,.13); }
 .intro { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2rem, 7vw, 7rem); }
-.about-section .body-copy { color: #e7dfcc; }
+.about-section .body-copy { color: #eadce6; }
 .about-section .body-copy .lead { color: var(--white); }
 .body-copy { color: var(--muted); font-size: clamp(1rem, 1.25vw, 1.1rem); }
 .body-copy .eyebrow { margin-bottom: 1rem; }
@@ -68,7 +70,7 @@ h1 span { color: var(--accent); }
 .organization h3 { color: var(--ink); margin-bottom: .4rem; }
 .philosophy { background: var(--dark); color: var(--white); text-align: center; }
 .philosophy-inner { max-width: 880px; padding-block: 1.2rem; }
-.philosophy .eyebrow { color: #d5bc98; }
+.philosophy .eyebrow { color: var(--accent); }
 .philosophy h2 { font-size: clamp(2.7rem, 5.6vw, 5.3rem); }
 .section h2, .section h3 { color: var(--white); }
 .section .eyebrow { color: var(--accent); }
@@ -77,9 +79,9 @@ h1 span { color: var(--accent); }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; justify-content: space-between; padding-block: 2.35rem 1.65rem; }
 .footer-inner p { font-size: .8rem; color: #bdbfb6; }
 .footer-inner nav a { font-size: .85rem; }
-.footer-inner nav a:hover { color: #e9cda5; }
+.footer-inner nav a:hover { color: var(--accent-hover); }
 .design-credit { text-align: center; font-size: .75rem; color: #bdbfb6; padding: 0 1rem 1.25rem; }
-.design-credit a:hover { color: #e9cda5; }
+.design-credit a:hover { color: var(--accent-hover); }
 @media (max-width: 800px) {
   .wrap, .header-inner { width: min(100% - 2.5rem, 1190px); }
   .header-inner { flex-wrap: wrap; }
