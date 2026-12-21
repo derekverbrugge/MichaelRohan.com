@@ -67,7 +67,8 @@ h1 span { color: var(--accent); }
 .philosophy-inner { max-width: 880px; padding-block: 1.2rem; }
 .philosophy .eyebrow { color: #d5bc98; }
 .philosophy h2 { font-size: clamp(2.7rem, 5.6vw, 5.3rem); }
-.section h2, .section h3, .section .eyebrow { color: var(--accent); }
+.section h2, .section h3 { color: var(--white); }
+.section .eyebrow { color: var(--accent); }
 .philosophy p:last-child { max-width: 56ch; font-size: clamp(1rem, 1.7vw, 1.25rem); color: #e0ded6; margin: 1.5rem auto 0; }
 .site-footer { background: var(--footer); color: #e4e1d9; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; justify-content: space-between; padding-block: 2.35rem 1.65rem; }
