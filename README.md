@@ -1,1 +1,12 @@
 # MichaelRohan.com
+
+Original, responsive one-page portfolio. No dependencies or build process.
+
+## Preview
+Run `python3 -m http.server 8000` from this folder, then open http://localhost:8000. The page also opens directly from index.html, using static navigation fallbacks when browser security blocks local fragment loading.
+
+## Publishing notes
+- Confirm the supplied biographical claims (including revenue, valuation, fundraising and personal roles) and photo publication permissions.
+- The unverified global lowest-cost claim is intentionally omitted; add it only with substantiation and a clear comparison basis.
+- Header and footer are separate HTML fragments, with in-page fallbacks to keep navigation accessible without JavaScript and during direct file preview. Update both fallbacks and fragments when changing navigation.
+- Deploy the contents of this directory to the chosen hosting provider. Canonical and indexing files assume https://michaelrohan.com/. Check domain configuration and HTTPS before making it public.
