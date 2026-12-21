@@ -45,7 +45,10 @@ h1 span { color: var(--accent); }
 .button span { font-size: 1.2rem; }
 .hero-figure img { aspect-ratio: 3/2; object-fit: contain; object-position: center; transform: scale(1.5); transform-origin: 60% 100%; }
 .section { padding-block: clamp(3.4rem, 6.5vw, 6.5rem); }
-.intro { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2rem, 7vw, 7rem); border-top: 1px solid var(--rule); }
+.about-section { background: #5a421f; border-top: 1px solid rgba(246,243,235,.13); }
+.intro { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2rem, 7vw, 7rem); }
+.about-section .body-copy { color: #e7dfcc; }
+.about-section .body-copy .lead { color: var(--white); }
 .body-copy { color: var(--muted); font-size: clamp(1rem, 1.25vw, 1.1rem); }
 .body-copy .eyebrow { margin-bottom: 1rem; }
 .body-copy h2 { color: var(--ink); margin-bottom: 1.5rem; }
