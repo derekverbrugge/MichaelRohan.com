@@ -31,8 +31,9 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 2rem); letter-spacing: -.025em; }
 nav { display: flex; flex-wrap: wrap; gap: .75rem 1.6rem; align-items: center; }
 nav a { font-size: .92rem; font-weight: 550; }
 nav a:hover { color: var(--accent); }
-.hero { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); align-items: center; gap: clamp(2rem, 4.5vw, 4.5rem); padding-block: clamp(3.5rem, 6vw, 6rem); }
-.hero-copy { padding-block: 1rem; }
+.hero { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); align-items: center; gap: clamp(2rem, 4.5vw, 4.5rem); --hero-space: clamp(3.5rem, 6vw, 6rem); padding-block: var(--hero-space) 0; }
+.hero-copy { padding-block: 1rem var(--hero-space); }
+.hero-figure { align-self: end; }
 .eyebrow { font-size: .75rem; margin-bottom: 1.1rem; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-weight: 650; }
 .location-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; background: var(--accent); margin-right: .5rem; vertical-align: 1px; }
 h1 { font-size: clamp(4rem, 8.35vw, 8.125rem); letter-spacing: -.067em; line-height: .92; margin-bottom: 1.5rem; }
@@ -55,8 +56,8 @@ h1 span { color: var(--accent); }
 .experience-section { background: #1e2320; }
 .feature { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(2.5rem, 7vw, 7rem); }
 .feature-figure img { object-fit: contain; }
-.experience-section .feature { align-items: start; }
-.experience-figure img { width: min(100%, 320px); height: auto; margin-inline: auto 0; }
+.experience-section .feature { align-items: start; column-gap: clamp(.75rem, 2vw, 2rem); }
+.experience-figure img { width: min(100%, 320px); height: auto; margin-inline: auto 0; transform: translateX(15%); }
 .community-figure img { aspect-ratio: 3/2; object-fit: cover; object-position: center; }
 .organization { border-top: 1px solid var(--rule); margin-top: 1.4rem; padding-top: 1.15rem; }
 .organization h3 { color: var(--ink); margin-bottom: .4rem; }
@@ -84,13 +85,14 @@ h1 span { color: var(--accent); }
   nav { gap: .55rem 1.1rem; }
   nav a { font-size: .84rem; }
   .hero, .intro, .feature { grid-template-columns: 1fr; gap: 1.8rem; }
-  .hero { padding-block: 2.8rem 3.3rem; }
+  .hero { padding-block: 2.8rem 0; }
   .hero-copy { padding-block: 0; }
   h1 { font-size: clamp(4.25rem, 13vw, 6.2rem); margin-bottom: 1.3rem; }
   .hero-description { margin-bottom: 1.5rem; }
   .hero-figure img, .community-figure img { aspect-ratio: 3/2; object-position: center; }
+  .experience-section .feature { column-gap: 1.8rem; }
   .experience-figure { order: 2; }
-  .experience-figure img { width: min(100%, 235px); margin-inline: auto; }
+  .experience-figure img { width: min(100%, 235px); margin-inline: auto; transform: none; }
   .footer-inner { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
   .philosophy-inner { padding-block: .25rem; }
 }
