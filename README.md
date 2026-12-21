@@ -14,3 +14,12 @@ Run `python3 -m http.server 8000` from this folder, then open http://localhost:8
 - The unverified global lowest-cost claim is intentionally omitted; add it only with substantiation and a clear comparison basis.
 - Header and footer are separate HTML fragments, with in-page fallbacks to keep navigation accessible without JavaScript and during direct file preview. Update both fallbacks and fragments when changing navigation.
 - Deploy the contents of this directory to the chosen hosting provider. Canonical and indexing files assume https://michaelrohan.com/. Check domain configuration and HTTPS before making it public.
+
+## Images
+- `assets/michael-rohan-hero-transparent.webp` — landscape transparent silver-bar hero.
+- `assets/michael-rohan-hero-landscape.webp` — opaque landscape portrait used for social and structured-data previews.
+- `assets/michael-rohan-full-body.webp` — experience-section cutout.
+- `assets/michael-rohan-community-landscape.webp` — community section photograph.
+- `assets/michael-rohan-with-column.webp` — alternate full-body cutout, retained for future layouts.
+
+Original photographs remain in the assets directory. The replacement assets are retouched images supplied in the site revision.

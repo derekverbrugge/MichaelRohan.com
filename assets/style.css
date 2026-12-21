@@ -31,7 +31,7 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 2rem); letter-spacing: -.025em; }
 nav { display: flex; flex-wrap: wrap; gap: .75rem 1.6rem; align-items: center; }
 nav a { font-size: .92rem; font-weight: 550; }
 nav a:hover { color: var(--accent); }
-.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 6.3rem); padding-block: clamp(3.5rem, 6vw, 6rem); }
+.hero { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); align-items: center; gap: clamp(2rem, 4.5vw, 4.5rem); padding-block: clamp(3.5rem, 6vw, 6rem); }
 .hero-copy { padding-block: 1rem; }
 .eyebrow { font-size: .75rem; margin-bottom: 1.1rem; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-weight: 650; }
 .location-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; background: var(--accent); margin-right: .5rem; vertical-align: 1px; }
@@ -42,7 +42,7 @@ h1 span { color: var(--accent); }
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 2rem; padding: .9rem 1.1rem; background: var(--accent); color: #151817; font-size: .95rem; font-weight: 600; border: 1px solid var(--accent); transition: background .15s, color .15s; }
 .button:hover { background: transparent; color: var(--accent); }
 .button span { font-size: 1.2rem; }
-.hero-figure img { aspect-ratio: 4/5; object-fit: cover; object-position: 53% 48%; }
+.hero-figure img { aspect-ratio: 3/2; object-fit: contain; object-position: center; }
 figcaption { display: flex; flex-wrap: wrap; gap: .25rem 1rem; justify-content: space-between; color: var(--muted); font-size: .75rem; padding-block: .7rem 0; }
 figcaption span { color: var(--accent); }
 .section { padding-block: clamp(3.4rem, 6.5vw, 6.5rem); }
@@ -56,9 +56,9 @@ figcaption span { color: var(--accent); }
 .body-copy a:hover { color: var(--ink); }
 .experience-section { background: #1e2320; }
 .feature { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(2.5rem, 7vw, 7rem); }
-.feature-figure img { aspect-ratio: 4/5; object-fit: cover; }
-.experience-figure img { object-position: center 64%; }
-.community-figure img { object-position: 50% 48%; }
+.feature-figure img { object-fit: contain; }
+.experience-figure img { width: min(100%, 320px); height: auto; margin-inline: auto; }
+.community-figure img { aspect-ratio: 3/2; object-fit: cover; object-position: center; }
 .organization { border-top: 1px solid var(--rule); margin-top: 1.4rem; padding-top: 1.15rem; }
 .organization h3 { color: var(--ink); margin-bottom: .4rem; }
 .philosophy { background: var(--dark); color: var(--white); text-align: center; }
@@ -89,11 +89,9 @@ figcaption span { color: var(--accent); }
   .hero-copy { padding-block: 0; }
   h1 { font-size: clamp(4.25rem, 13vw, 6.2rem); margin-bottom: 1.3rem; }
   .hero-description { margin-bottom: 1.5rem; }
-  .hero-figure img { aspect-ratio: 1/1; object-position: center; }
-  .feature-figure img { aspect-ratio: 5/4; }
+  .hero-figure img, .community-figure img { aspect-ratio: 3/2; object-position: center; }
   .experience-figure { order: 2; }
-  .experience-figure img { object-position: center 62%; }
-  .community-figure img { object-position: center 55%; }
+  .experience-figure img { width: min(100%, 235px); }
   .footer-inner { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
   .philosophy-inner { padding-block: .25rem; }
 }
