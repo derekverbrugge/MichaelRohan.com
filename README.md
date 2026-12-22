@@ -16,6 +16,7 @@ Run `python3 -m http.server 8000` from this folder, then open http://localhost:8
 - Deploy the contents of this directory to the chosen hosting provider. Canonical and indexing files assume https://michaelrohan.com/. Check domain configuration and HTTPS before making it public.
 
 ## Images
+- `assets/hero-galaxy.webp` — original AI-generated spiral galaxy hero background, optimized for loading performance.
 - `assets/michael-rohan-hero-final.webp` — approved final transparent hero with corrected Royal Canadian Mint silver bar.
 - `assets/michael-rohan-hero-final-social.webp` — matching opaque portrait used for social and structured-data previews.
 - `assets/michael-rohan-leaning-portrait.webp` — approved transparent experience-section cutout.

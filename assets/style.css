@@ -33,6 +33,7 @@ h3 { font-size: clamp(1.45rem, 2.5vw, 2rem); letter-spacing: -.025em; }
 nav { display: flex; flex-wrap: wrap; gap: .75rem 1.6rem; align-items: center; }
 nav a { font-size: .92rem; font-weight: 550; }
 nav a:hover { color: var(--accent); }
+.hero-section { background-color: var(--paper); background-image: linear-gradient(90deg, rgba(8,10,10,.88) 0%, rgba(8,10,10,.74) 34%, rgba(8,10,10,.2) 64%, rgba(8,10,10,.12) 100%), url("hero-galaxy.webp"); background-size: cover; background-position: center, center 52%; background-repeat: no-repeat; }
 .hero { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); align-items: center; gap: clamp(2rem, 4.5vw, 4.5rem); --hero-space: clamp(3.5rem, 6vw, 6rem); padding-block: var(--hero-space) 0; }
 .hero-copy { padding-block: 1rem var(--hero-space); }
 .hero-figure { align-self: end; }
@@ -95,6 +96,7 @@ h1 span { color: var(--accent); }
   nav { gap: .55rem 1.1rem; }
   nav a { font-size: .84rem; }
   .hero, .intro, .feature { grid-template-columns: 1fr; gap: 1.8rem; }
+  .hero-section { background-image: linear-gradient(180deg, rgba(8,10,10,.87) 0%, rgba(8,10,10,.74) 34%, rgba(8,10,10,.2) 65%, rgba(8,10,10,.1) 100%), url("hero-galaxy.webp"); background-position: center, 67% center; }
   .hero { padding-block: 2.8rem 0; }
   .hero-copy { padding-block: 0; }
   h1 { font-size: clamp(4.25rem, 13vw, 6.2rem); margin-bottom: 1.3rem; }
