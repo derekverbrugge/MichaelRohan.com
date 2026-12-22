@@ -113,11 +113,10 @@ h1 span { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
 
 /* Playful decorative accents, kept outside the main text and images. */
-.hero-emblems { display: inline-block; white-space: nowrap; margin-inline-start: .25em; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-size: .82em; vertical-align: .05em; }
-.hero-section, .section { position: relative; }
-.hero-section::before, .hero-section::after, .section::before, .section::after { content: ""; position: absolute; pointer-events: none; clip-path: polygon(50% 0%, 60% 39%, 100% 50%, 60% 61%, 50% 100%, 40% 61%, 0% 50%, 40% 39%); z-index: 1; background: var(--accent); }
-.hero-section::before, .section::before { width: 1.5rem; height: 1.5rem; right: clamp(1.4rem, 5vw, 4.5rem); top: 1.35rem; opacity: .8; }
-.hero-section::after, .section::after { width: .65rem; height: .65rem; right: clamp(.5rem, 3vw, 2.8rem); top: .9rem; opacity: .65; background: var(--white); }
-.philosophy::before, .community-feature::before { right: auto; left: clamp(1.4rem, 5vw, 4.5rem); }
-.philosophy::after, .community-feature::after { right: auto; left: clamp(.5rem, 3vw, 2.8rem); }
-@media (max-width: 620px) { .hero-section::before, .section::before { width: 1.05rem; height: 1.05rem; top: .9rem; } .hero-section::after, .section::after { width: .45rem; height: .45rem; top: .6rem; } }
+.experience-section, .philosophy { position: relative; }
+.experience-section::before, .experience-section::after, .philosophy::before, .philosophy::after { content: ""; position: absolute; pointer-events: none; clip-path: polygon(50% 0%, 60% 39%, 100% 50%, 60% 61%, 50% 100%, 40% 61%, 0% 50%, 40% 39%); z-index: 1; background: var(--accent); }
+.experience-section::before, .philosophy::before { width: 1.5rem; height: 1.5rem; right: clamp(1.4rem, 5vw, 4.5rem); top: 1.35rem; opacity: .8; }
+.experience-section::after, .philosophy::after { width: .65rem; height: .65rem; right: clamp(.5rem, 3vw, 2.8rem); top: .9rem; opacity: .65; background: var(--white); }
+.philosophy::before { right: auto; left: clamp(1.4rem, 5vw, 4.5rem); }
+.philosophy::after { right: auto; left: clamp(.5rem, 3vw, 2.8rem); }
+@media (max-width: 620px) { .experience-section::before, .philosophy::before { width: 1.05rem; height: 1.05rem; top: .9rem; } .experience-section::after, .philosophy::after { width: .45rem; height: .45rem; top: .6rem; } }
